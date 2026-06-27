@@ -1,0 +1,55 @@
+.tooltip-wrap {
+  position: relative;
+  display: inline-flex;
+}
+
+.tooltip-label {
+  position: absolute;
+  left: 50%;
+  opacity: 0;
+  pointer-events: none;
+  white-space: nowrap;
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-size: 12px;
+  font-weight: 500;
+  padding: 6px 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-md);
+  z-index: 200;
+  transition: opacity 0.15s ease, transform 0.15s ease;
+  transform: translateX(calc(-50% + var(--tooltip-shift-x, 0px))) scale(0.95);
+}
+
+.tooltip-label--top {
+  bottom: calc(100% + 8px);
+}
+
+.tooltip-label--bottom {
+  top: calc(100% + 8px);
+}
+
+.tooltip-label--align-start {
+  left: 0;
+  transform: translateX(var(--tooltip-shift-x, 0px)) scale(0.95);
+}
+
+.tooltip-label--align-end {
+  left: auto;
+  right: 0;
+  transform: translateX(var(--tooltip-shift-x, 0px)) scale(0.95);
+}
+
+.tooltip-label--visible {
+  opacity: 1;
+}
+
+.tooltip-label--align-center.tooltip-label--visible {
+  transform: translateX(calc(-50% + var(--tooltip-shift-x, 0px))) scale(1);
+}
+
+.tooltip-label--align-start.tooltip-label--visible,
+.tooltip-label--align-end.tooltip-label--visible {
+  transform: translateX(var(--tooltip-shift-x, 0px)) scale(1);
+}

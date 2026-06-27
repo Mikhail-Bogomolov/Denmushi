@@ -1,0 +1,19 @@
+.confirm-modal {
+  max-width: 400px;
+}
+
+.confirm-modal-message {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.confirm-modal-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.confirm-modal-actions .btn {
+  flex: 1;
+}

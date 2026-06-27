@@ -1,0 +1,10 @@
+{
+  "name": "denmushi",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -k -r -n gateway,auth,messaging,web -c blue,green,yellow,magenta \"go run ./services/gateway/cmd/gateway\" \"go run ./services/auth/cmd/auth\" \"go run ./services/messaging/cmd/messaging\" \"npm run dev --prefix apps/web\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

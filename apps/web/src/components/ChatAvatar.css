@@ -1,0 +1,44 @@
+.chat-avatar {
+  position: relative;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-full);
+}
+
+.chat-avatar--sm { width: 40px; height: 40px; }
+.chat-avatar--md { width: 48px; height: 48px; }
+
+.chat-avatar--beetle,
+.chat-avatar--saved {
+  background: linear-gradient(145deg, rgba(0, 48, 135, 0.25) 0%, var(--color-bg-tertiary) 100%);
+  border: 1.5px solid var(--color-border);
+}
+
+.chat-avatar--saved {
+  background: linear-gradient(145deg, rgba(255, 215, 0, 0.15) 0%, var(--color-bg-tertiary) 100%);
+  border-color: rgba(255, 215, 0, 0.35);
+}
+
+.chat-avatar-star {
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  font-size: 10px;
+  color: #FFD700;
+  text-shadow: 0 0 4px rgba(255, 215, 0, 0.8);
+}
+
+.chat-avatar--group {
+  background: var(--color-bg-tertiary);
+  border: 1.5px solid var(--color-border);
+  overflow: hidden;
+}
+
+.chat-avatar-mini {
+  position: absolute;
+}
+
+.chat-avatar-mini--1 { left: 2px; top: 4px; opacity: 0.9; }
+.chat-avatar-mini--2 { right: 0; bottom: 2px; opacity: 0.75; }

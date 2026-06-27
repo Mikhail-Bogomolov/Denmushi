@@ -1,0 +1,185 @@
+.mesh-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 8px;
+  border-radius: var(--radius-full);
+  background: rgba(0, 166, 81, 0.15);
+  border: 1px solid rgba(0, 166, 81, 0.35);
+  color: var(--color-accent);
+  font-size: 11px;
+}
+
+.mesh-status--offline {
+  background: rgba(255, 193, 7, 0.12);
+  border-color: rgba(255, 193, 7, 0.4);
+  color: #ffc107;
+}
+
+.mesh-status--peers {
+  animation: mesh-pulse 2s ease-in-out infinite;
+}
+
+.mesh-status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.mesh-status-queue {
+  min-width: 16px;
+  height: 16px;
+  padding: 0 4px;
+  border-radius: var(--radius-full);
+  background: var(--color-accent);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@keyframes mesh-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.65; }
+}
+
+.mesh-settings {
+  border: 1px solid rgba(0, 166, 81, 0.25);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  background: linear-gradient(135deg, rgba(0, 166, 81, 0.06) 0%, transparent 60%);
+}
+
+.mesh-settings-badge {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-accent);
+  margin-bottom: 8px;
+}
+
+.mesh-settings-desc {
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  margin: 0 0 14px;
+  line-height: 1.5;
+}
+
+.mesh-settings-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.mesh-settings-toggle {
+  position: relative;
+  width: 44px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.mesh-settings-toggle input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.mesh-settings-slider {
+  position: absolute;
+  inset: 0;
+  background: var(--color-bg-tertiary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.mesh-settings-slider::before {
+  content: '';
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  left: 2px;
+  top: 2px;
+  background: var(--color-text-muted);
+  border-radius: 50%;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.mesh-settings-toggle input:checked + .mesh-settings-slider {
+  background: rgba(0, 166, 81, 0.35);
+  border-color: var(--color-accent);
+}
+
+.mesh-settings-toggle input:checked + .mesh-settings-slider::before {
+  transform: translateX(20px);
+  background: var(--color-accent);
+}
+
+.mesh-settings-stats--always {
+  margin-bottom: 14px;
+}
+
+.mesh-settings-status-line strong.mesh-status-ok {
+  color: var(--color-accent);
+}
+
+.mesh-settings-status-line strong.mesh-status-off {
+  color: var(--color-text-muted);
+}
+
+.mesh-settings-ble-hint {
+  padding: 12px;
+  margin-bottom: 14px;
+  border-radius: var(--radius-md);
+  background: rgba(0, 48, 135, 0.12);
+  border: 1px solid rgba(0, 48, 135, 0.25);
+}
+
+.mesh-settings-ble-hint p {
+  margin: 0 0 10px;
+  font-size: 13px;
+  color: var(--color-text-secondary);
+}
+
+.mesh-settings-stats {
+  font-size: 12px;
+  color: var(--color-text-muted);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 12px;
+}
+
+.mesh-settings-error {
+  color: var(--color-danger);
+  font-size: 13px;
+  margin: 8px 0 0;
+}
+
+.mesh-settings-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.mesh-toast {
+  font-size: 12px;
+  color: var(--color-accent);
+  padding: 4px 0;
+  text-align: center;
+}
+
+.chat-mesh-toast {
+  padding: 6px 16px;
+  background: rgba(0, 166, 81, 0.08);
+  border-top: 1px solid rgba(0, 166, 81, 0.2);
+  margin: 0;
+}

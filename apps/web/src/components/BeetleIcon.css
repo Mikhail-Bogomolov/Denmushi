@@ -1,0 +1,29 @@
+.beetle-icon {
+  display: block;
+  flex-shrink: 0;
+}
+
+.beetle-icon--pulse .beetle-glow {
+  animation: beetle-pulse 2s ease-in-out infinite;
+}
+
+@keyframes beetle-pulse {
+  0%, 100% { opacity: 0.4; transform-origin: center; }
+  50% { opacity: 0.9; }
+}
+
+.beetle-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.beetle-logo-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
